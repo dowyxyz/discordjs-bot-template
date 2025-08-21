@@ -1,0 +1,21 @@
+#######################################################
+##
+## Made by dowy.xyz
+## https://github.com/dowyxyz
+##
+#######################################################
+
+commands:
+
+  ping:
+    enabled: true
+  # This command does not have a 'permissions' section, so it is public for everyone.
+
+  member-count:
+    enabled: true
+    permissions:
+      # The user must have ONE of these roles OR be ONE of these users.
+      roles:
+        - "USER_ID" # <-- INSERT ROLE ID
+      users:
+        - "USER_ID" # <-- INSERT USER ID

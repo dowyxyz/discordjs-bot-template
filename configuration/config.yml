@@ -1,0 +1,35 @@
+#######################################################
+##
+## Made by dowy.xyz
+## https://github.com/dowyxyz
+##
+#######################################################
+
+bot_token: "BOT_TOKEN"
+client_id: "CLIENT_ID"
+guild_id: "GUILD_ID"
+mongo_uri: "MONGO_URI"
+
+status:
+  interval_seconds: 15
+
+  # Activity types: Playing, Streaming, Listening, Watching, Competing
+  # Variables for status:
+  # {guildName} - Server name
+  # {memberCount} - Total member count
+  # {onlineCount} - Number of online members
+  # {boostCount} - Number of server boosts
+  # {channelCount} - Total number of channels
+  # {roleCount} - Total number of roles
+
+  messages:
+    - type: "Watching"
+      text: "{memberCount} members"
+    - type: "Listening"
+      text: "on server {guildName}"
+    - type: "Playing"
+      text: "with {onlineCount} online"
+    - type: "Watching"
+      text: "{boostCount} boosts!"
+    - type: "Competing"
+      text: "in {channelCount} channels"

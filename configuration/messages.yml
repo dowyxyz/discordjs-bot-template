@@ -1,0 +1,45 @@
+#######################################################
+##
+## Made by dowy.xyz
+## https://github.com/dowyxyz
+##
+#######################################################
+
+# Variables you can use in descriptions:
+# {ping} - Show actually ping
+# {botName} - Show bot name
+# {startupCount} - Show startup count
+
+embeds:
+
+  ping:
+    author: "{botName}"
+    authoricon: ""
+    title: "🏓 Pong!"
+    description: "My current ping is `{ping}ms`."
+    footer: "Dowy.xyz"
+    footericon: ""
+    timestamp: true
+    image: ""
+    thumbnail: ""
+    color: "#5865F2"
+
+  member-count:
+    author: "{guildName}"
+    authoricon: ""
+    title: "📊 Member Count"
+    description: "There are currently **{memberCount}** members on this server."
+    footer: "Server Statistics"
+    footericon: ""
+    timestamp: true
+    color: "#00FF00"
+
+  noPermission:
+    author: "Error"
+    authoricon: ""
+    title: "⛔ Access Denied"
+    description: "Unfortunately, you do not have the required permissions to use this command."
+    footer: ""
+    footericon: ""
+    timestamp: false
+    color: "#FF0000"

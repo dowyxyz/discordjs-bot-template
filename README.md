@@ -31,8 +31,9 @@ Install my-project with npm  (Open the folder with downloaded project)
     
 ## Screenshots
 
-![Configuration](<img width="1450" height="2022" alt="carbon (5)" src="https://github.com/user-attachments/assets/e0844194-6a42-4880-94d1-24706578b1de" />)
-![Messages](<img width="1872" height="2018" alt="carbon (6)" src="https://github.com/user-attachments/assets/df83cd46-6552-4ccf-9b65-11742afdbbd6" />)
-![Commands](<img width="1704" height="1124" alt="carbon (7)" src="https://github.com/user-attachments/assets/ed5663a8-898f-40f7-ab1e-735f0e9b250c" />)
+
+<img width="1704" height="1124" alt="carbon (7)" src="https://github.com/user-attachments/assets/a316d9e8-c548-43a2-934c-be8f6a50911c" />
+<img width="1450" height="2022" alt="carbon (5)" src="https://github.com/user-attachments/assets/47cc0689-28c1-4402-bf5b-af2dcc723908" />
+<img width="1872" height="2018" alt="carbon (6)" src="https://github.com/user-attachments/assets/d250c2d1-3133-48ae-895f-35db84d8c15a" />
 
 
